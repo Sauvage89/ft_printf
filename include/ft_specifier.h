@@ -6,13 +6,11 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 13:59:23 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/27 13:59:44 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 11:24:50 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 #ifndef FT_SPECIFIER_H
 # define FT_SPECIFIER_H
-
-# include <aio.h>
 
 typedef union u_value
 {

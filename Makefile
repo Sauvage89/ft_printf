@@ -6,7 +6,7 @@
 #    By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/05 14:02:03 by lensauva          #+#    #+#              #
-#    Updated: 2026/12/01 11:10:50 by lensauva         ###   ########lyon.fr    #
+#    Updated: 2026/12/01 11:32:18 by lensauva         ###   ########lyon.fr    #
 #                                                                              #
 # **************************************************************************** #
 
@@ -34,9 +34,7 @@ SRC_FILES		:= ft_printf.c \
 				   ft_set_hex.c \
 				   ft_utils_put_1.c \
 				   ft_utils_put_2.c \
-				   ft_utils_put_3.c \
 				   ft_utils_str.c \
-				   ft_utils_str_2.c \
 				   ft_specifier.c
 
 SRCS			:= $(addprefix $(DIR_SRC)/, $(SRC_FILES))

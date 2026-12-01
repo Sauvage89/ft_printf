@@ -6,12 +6,27 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 13:50:14 by lensauva          #+#    #+#             */
-/*   Updated: 2026/12/01 11:00:31 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 11:33:53 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_utils.h"
 #include "ft_specifier.h"
+#include <unistd.h>
+
+ssize_t	ft_putstr_fd(const char *s, int fd)
+{
+	ssize_t	ret;
+	size_t	len;
+
+	if (!s)
+		return (ERROR_PARAMPTR_NULL);
+	len = ft_strlen(s);
+	ret = write(fd, s, len);
+	if (ret < (ssize_t)len)
+		return (ERROR_WRITE);
+	return (ret);
+}
 
 static ssize_t	ft_putvalue_fd(t_specifier *spec, char cspecifier, int fd)
 {
@@ -24,7 +39,7 @@ static ssize_t	ft_putvalue_fd(t_specifier *spec, char cspecifier, int fd)
 	else if (cspecifier == 'i')
 		return (ft_putint_nsign_fd(spec->value.as_int, fd));
 	else if (cspecifier == 'u')
-		return (ft_putuintbase_fd(spec->value.as_uint, fd, "0123456789"));
+		return (ft_putuintbase_fd(spec->value.as_uint, fd, BASE_10));
 	else if (cspecifier == 'x')
 		return (ft_putuintbase_fd(spec->value.as_uint, fd, BASE_16_DOWN));
 	else if (cspecifier == 'X')

@@ -6,7 +6,7 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 13:53:53 by lensauva          #+#    #+#             */
-/*   Updated: 2026/12/01 11:00:35 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 11:18:13 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,6 @@
 
 void	ft_set_sign(char cspecifier, t_specifier *tspecifier)
 {
-	ft_strcpy(tspecifier->sign, "");
 	if (ft_strchr("id", cspecifier)
 		&& tspecifier->value.as_int < 0)
 		ft_strcpy(tspecifier->sign, "-");

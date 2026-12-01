@@ -6,13 +6,18 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 13:49:44 by lensauva          #+#    #+#             */
-/*   Updated: 2026/12/01 11:05:00 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 11:33:41 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "ft_utils.h"
 #include <stdint.h>
 #include <unistd.h>
-#include "ft_utils.h"
+
+ssize_t	ft_putchar_fd(char c, int fd)
+{
+	return (write(fd, &c, 1));
+}
 
 ssize_t	ft_putint_nsign_fd(long n, int fd)
 {
