@@ -6,13 +6,12 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 13:50:14 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/28 21:23:22 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 11:00:31 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_utils.h"
 #include "ft_specifier.h"
-#include "libft.h"
 
 static ssize_t	ft_putvalue_fd(t_specifier *spec, char cspecifier, int fd)
 {

@@ -6,7 +6,7 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 18:51:20 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/28 18:51:47 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 10:43:03 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,8 @@ int	ft_atoi(const char *nptr)
 	long	nb;
 	long	sign;
 
+	if (nptr == 0)
+		return (0);
 	i = 0;
 	nb = 0;
 	sign = 1;

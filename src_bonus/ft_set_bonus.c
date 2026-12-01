@@ -6,7 +6,7 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 11:19:16 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/28 21:54:20 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 10:54:40 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ static void	ft_set_value(t_specifier *spec, void *value)
 	if (spec->converter == 'c')
 		spec->value = (t_value){.as_chr = (char)(unsigned long)value};
 	else if (spec->converter == 's')
-		spec->value = (t_value){.as_str = (char *)(unsigned long)value};
+		spec->value = (t_value){.as_str = ft_strdup((char *)(unsigned long)value)};
 	if (spec->converter == 'd')
 		spec->value = (t_value){.as_int = (int)(unsigned long)value};
 	if (spec->converter == 'i')
@@ -43,18 +43,18 @@ static void	ft_set_asflag(t_specifier *spec)
 	spec->asflag.as_prefix = 0;
 	spec->asflag.as_value = 1;
 	spec->asflag.as_suffix = 0;
-	if ((ft_strchr(spec->flag, '0')
-		&& !ft_strchr(spec->flag, '-') && !ft_strchr("cs", spec->converter))
-		|| ft_strchr(spec->flag, '.'))
+	if (((ft_strchr(spec->flag, '0')
+		&& !ft_strchr(spec->flag, '-'))
+		|| ft_strchr(spec->flag, '.')) && !ft_strchr("cs", spec->converter))
 		spec->asflag.as_prefix = 1;
-	if ((ft_strchr(spec->flag, '0') && !ft_strchr(spec->flag, '.'))
+	if ((ft_strchr(spec->flag, '0') && (!ft_strchr(spec->flag, '.')))
 		|| ft_strchr(spec->flag, '-'))
 		spec->asflag.as_width = 0;
 	if (ft_strchr(spec->flag, '-'))
 		spec->asflag.as_suffix = 1;
 	if (ft_strchr(spec->flag, '.') && ft_strchr("i", spec->converter)
 		&& spec->value.as_int == 0
-		&& ft_atoi(ft_strnstr(spec->flag, ".", ft_strlen(spec->flag)) + 1) == 0)
+		&& ft_atoi(ft_strnstr(spec->flag, ".", ft_strlen(spec->flag)) + 1) == 0 || spec)
 		spec->asflag.as_value = 0;
 }
 

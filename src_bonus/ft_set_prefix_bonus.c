@@ -6,7 +6,7 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 18:27:31 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/28 21:48:37 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 10:50:13 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ static void	ft_set_size_prefix_zero(t_specifier *spec)
 		nb_flag = 0;
 	spec->prefix.size = nb_flag;
 }
-
+#include <stdio.h>
 static void	ft_set_size_prefix_dot(t_specifier *spec)
 {
 	char	buffer[19];
@@ -41,7 +41,10 @@ static void	ft_set_size_prefix_dot(t_specifier *spec)
 
 	nb_flag = ft_atoi(ft_strrchr(spec->flag, '.') + 1);
 	if (spec->converter == 's' && (size_t)nb_flag < ft_strlen(spec->value.as_str))
+	{
 		(spec->value.as_str)[nb_flag] = 0;
+		nb_flag -= ft_strlen(spec->value.as_str);
+	}
 	if (spec->converter == 'd' || spec->converter == 'i')
 		nb_flag -= len_int(spec->value.as_int);
 	else if (ft_strchr("uxX", spec->converter))

@@ -6,7 +6,7 @@
 #    By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/05 14:02:03 by lensauva          #+#    #+#              #
-#    Updated: 2026/11/28 21:08:59 by lensauva         ###   ########lyon.fr    #
+#    Updated: 2026/12/01 11:06:06 by lensauva         ###   ########lyon.fr    #
 #                                                                              #
 # **************************************************************************** #
 
@@ -39,7 +39,9 @@ SRC_FILES		:= ft_printf.c \
 				   ft_set_hex.c \
 				   ft_utils_put_1.c \
 				   ft_utils_put_2.c \
+				   ft_utils_put_3.c \
 				   ft_utils_str.c \
+				   ft_utils_str_2.c \
 				   ft_specifier.c
 
 SRC_FILES_BONUS	:= ft_printf_bonus.c \

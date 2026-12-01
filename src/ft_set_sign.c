@@ -6,13 +6,12 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 13:53:53 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/27 20:30:18 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 11:00:35 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_specifier.h"
 #include "ft_utils.h"
-#include "libft.h"
 
 void	ft_set_sign(char cspecifier, t_specifier *tspecifier)
 {

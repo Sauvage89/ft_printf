@@ -6,13 +6,12 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 14:21:03 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/27 20:31:22 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 11:00:35 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_utils.h"
 #include "ft_specifier.h"
-#include "libft.h"
 
 void	ft_set_hex(char cspecifier, t_specifier *tspecifier)
 {

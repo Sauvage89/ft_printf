@@ -6,11 +6,12 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 18:54:34 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/28 19:05:22 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 14:42:19 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
+#include <stdlib.h>
 
 char	*ft_strnstr(const char *big, const char *little, unsigned int len)
 {
@@ -59,4 +60,26 @@ size_t	ft_strlen(const char *str)
 	while (str[i])
 		i++;
 	return (i);
+}
+
+int	ft_isascii(int c)
+{
+	return (c >= ' ' && c <= '~');
+}
+
+char	*ft_strdup(char *s)
+{
+	char			*new;
+	unsigned int	i;
+
+	if (s == 0)
+		return (0);
+	new = (char *)malloc(sizeof(char) * (ft_strlen(s) + 1));
+	if (new == 0)
+		return (0);
+	i = -1;
+	while (s[++i])
+		new[i] = s[i];
+	new[i] = 0;
+	return (new);
 }

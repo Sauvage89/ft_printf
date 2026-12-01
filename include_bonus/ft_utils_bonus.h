@@ -6,7 +6,7 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 19:06:42 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/28 21:25:06 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/11/30 14:40:44 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 #ifndef FT_UTILS_BONUS_H
@@ -44,6 +44,8 @@ char			*ft_strnstr(const char *big, const char *little, unsigned int len);
 void			*ft_memset(void *s, int c, size_t n);
 int				ft_isdigit(int c);
 int				ft_atoi(const char *nptr);
+int				ft_isascii(int c);
+char			*ft_strdup(char *s);
 
 
 #endif

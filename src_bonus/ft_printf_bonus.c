@@ -6,7 +6,7 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 12:39:25 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/28 21:13:45 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 10:52:50 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,22 +36,25 @@ static int	ft_verifier(const char *format)
 		return (i + 2);
 	return (1);
 }
-
+#include <stdio.h>
 static ssize_t	ft_print_specifier(char *flag, char cspecifier, void *value)
 {
 	t_specifier	spec;
+	ssize_t		ret;
 
 	ft_set_specifier(&spec, flag, cspecifier, value);
-	if (spec.converter == 's' && spec.value.as_str == 0)
-		return (ft_putstr_fd("(null)", 1));
 	if (spec.converter == 'p' && spec.value.as_ptr == 0)
 		return (ft_putstr_fd("(nil)", 1));
-	ft_set_width(&spec);
 	ft_set_sign(&spec);
 	ft_set_hex(&spec);
 	ft_set_prefix(&spec);
+	ft_set_width(&spec);
 	ft_set_suffix(&spec);
-	return (ft_putspec_fd(&spec, 1));
+	ret = ft_putspec_fd(&spec, 1);
+	printf("here\n");
+	if (spec.converter == 's')
+		free(spec.value.as_str);
+	return (ret);
 }
 
 static ssize_t	ft_dispatch(const char **format, va_list ap, size_t *ret)

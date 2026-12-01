@@ -6,7 +6,7 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 15:58:20 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/28 21:26:56 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 11:00:48 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -269,16 +269,16 @@ void	test_all(void)
 	t_arg	u[] = {0, 52, -52, (t_arg)UINT_MAX};
 	t_arg	x[] = {0, 52, 255, -52, (t_arg)UINT_MAX};
 
-/*	test_conv('c', c, COUNT(c));
+//	test_conv('c', c, COUNT(c));
 	test_conv('s', s, COUNT(s));
-	test_conv('p', p, COUNT(p));
-	test_conv('d', d, COUNT(d));
-*/	test_conv('i', d, COUNT(d));
-/*	test_conv('u', u, COUNT(u));
-	test_conv('x', x, COUNT(x));
-	test_conv('X', x, COUNT(x));
-*/}
-
+//	test_conv('p', p, COUNT(p));
+//	test_conv('d', d, COUNT(d));
+//	test_conv('i', d, COUNT(d));
+//	test_conv('u', u, COUNT(u));
+//	test_conv('x', x, COUNT(x));
+//	test_conv('X', x, COUNT(x));
+}
+/*
 int	main(int ac, char **av)
 {
 	int	i;
@@ -298,4 +298,12 @@ int	main(int ac, char **av)
 	test_all();
 	printf("\nTOTAL : %d tests, %d OK, %d KO\n", g_ok + g_ko, g_ok, g_ko);
 	return (g_ko != 0);
+}*/
+
+int	main()
+{
+	int	nb = 5;
+
+	ft_printf("'%-.6s'\n", 0);
+	printf("'%-.6s'\n", 0);
 }

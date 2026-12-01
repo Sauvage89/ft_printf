@@ -6,11 +6,10 @@
 /*   By: lensauva <lensauva@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 13:24:35 by lensauva          #+#    #+#             */
-/*   Updated: 2026/11/27 20:56:35 by lensauva         ###   ########lyon.fr   */
+/*   Updated: 2026/12/01 11:00:35 by lensauva         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
 #include "ft_printf.h"
 #include "ft_specifier.h"
 #include "ft_set_specifier.h"
