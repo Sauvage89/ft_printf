@@ -41,16 +41,6 @@ At the root of the repository:
 
 The Makefile provides the rules all, clean, fclean and re, and avoids unnecessary relinking.
 
-## Dependencies
-
-This project uses libft as a Git submodule.
-
-To clone the project with its dependencies:
-- `git clone --recurse-submodules <repository_url>`
-
-if the repository has already been cloned without its submodules:
-- `git submodule update --init --recursive`
-
 ## Usage
 
 Include the header in your source file:
@@ -66,7 +56,6 @@ Compile your program and link it against the library:
 - `printf(3) – Linux manual page`
 - `The 42 Norm`
 - `Peer-to-peer learning`
-- `Inthernet`
 
 ## COMPORTEMENT OF FLAG
 
